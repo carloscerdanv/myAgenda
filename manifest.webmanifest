@@ -1,13 +1,13 @@
 {
   "id": "./",
-  "name": "Time Tracker 2027",
-  "short_name": "Time Tracker",
+  "name": "myAgenda",
+  "short_name": "myAgenda",
   "description": "Working Abroad, holiday, sick leave and Flextime tracker",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3f6fc",
-  "theme_color": "#6650d6",
+  "theme_color": "#4c2882",
   "orientation": "any",
   "icons": [
     {
