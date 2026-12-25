@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "myAgenda",
-  "short_name": "myAgenda",
+  "name": "MyAgenda",
+  "short_name": "MyAgenda",
   "description": "Working Abroad, holiday, sick leave and Flextime tracker",
   "start_url": "./index.html",
   "scope": "./",
